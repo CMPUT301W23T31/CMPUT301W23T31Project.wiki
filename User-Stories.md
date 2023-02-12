@@ -86,20 +86,15 @@
 |**See a visual representation of a QR code relatively unique to that QR code** |   
 |  **Medium**  |
 
-
-**Player Profile**:
-
 | **2** |
 | ----  |
-|**I want a profile with a unique username and my contact information** |   
+|**Have a profile with a unique username and contact information** |   
 |  **Small**  |
 
 | **6** |
 | ----  |
-|**I do not want to log into my application using a username and password as my device can identify me** |   
+|**Not needing to log into the application using a username and password as the device can identify the User** |   
 |  **Large**  |
-
-**Searching**:
 
 | **2** |
 | ----  |
@@ -111,14 +106,10 @@
 |**Searching for nearby QR codes by using geolocation** |   
 |  **Medium**  |
 
-**Location**:
-
 | **8** |
 | ----  |
 |**See a map of geo-locations of nearby QR codes** |   
 |  **Large**  |
-
-**Scoring**:
 
 | **2** |
 | ----  |
@@ -130,23 +121,19 @@
 |**See an estimate of my ranking for the highest scoring unique QR code** |   
 |  **Small**  |
 
-**Privacy**:
-
 | **2** |
 | ----  |
-|**A player don’t want the actual code recorded** |   
+|**Player doesn't want the actual code recorded** |   
 |  **Medium**  |
 
 | **2** |
 | ----  |
-|**A player wants to be able to decline recording geolocation for privacy reasons** |   
+|**Player wants to be able to decline recording geolocation for privacy reasons** |   
 |  **Medium**  |
-
-**Owner**:
 
 | **4** |
 | ----  |
-|**An owner don’t want to store big images online** |   
+|**An owner doesn't want to store big images online** |   
 |  **Medium**  |
 
 
