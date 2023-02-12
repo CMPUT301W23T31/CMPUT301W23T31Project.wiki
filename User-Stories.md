@@ -9,7 +9,7 @@
 
 **Risk Level**: Small, Medium, Large
 
-****User Stories** : **
+**User Stories**:
 
 | **4** |
 | ----  |
