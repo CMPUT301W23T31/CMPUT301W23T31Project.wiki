@@ -21,7 +21,7 @@
 | US 02.05.01 | As a player, I want QR codes to have a unique human readable name | 4 | Medium | 
 | US 02.06.01 | As a player, I want to see a visual representation of a QR code relatively unique to that QR code | 4 | Medium |
 | US 04.01.01 | As a player, I want a profile with a unique username and my contact information | 2 | Small |
-| US 04.02.01 | As a player, I do not want to log into my application using a username and password as my device can identify me | 6 | Large |
+| US 04.02.01 | As a player, I do not want to log into my application using a username and password as my device can identify me | 4 | Large |
 | US 05.01.01 | As a player, I want to search for other players by username | 2 | Small |
 | US 05.02.01 | As a player, I want to search for nearby QR codes by using geolocation | 4 | Medium |
 | US 06.01.01 | As a player, I want to see a map of geo-locations of nearby QR codes | 8 | Large | 
