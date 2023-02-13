@@ -7,3 +7,5 @@ Here are the deliverables for Project Part 2.
 > [CRC Cards](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/CRC-Cards)
 
 > [User Stories](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/User-Stories)
+
+> [Storyboard](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Storyboard)
