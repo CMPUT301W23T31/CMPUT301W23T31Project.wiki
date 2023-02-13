@@ -6,7 +6,7 @@
 **User Stories**:
 
 
-| User Story code | User Story Description | Story Points | Risk Level | Complete 
+| User Story code | User Story Description | Story Points | Risk Level |
 
 | **4** |
 | ----  |
