@@ -1,4 +1,4 @@
-This page stores all the user stories with assigned Story Points and Risk level on the scale listed below. Ckeck out our > [Kanban Board] to see the detailed view of user stories in progress.
+This page stores all the user stories with assigned Story Points and Risk level on the scale listed below. Ckeck out our [Kanban Board](https://github.com/orgs/CMPUT301W23T31/projects/3) to see the detailed view of user stories in progress.
 
 **Story Points**: 1/2, 1, 2, 4, 8, 16...(Powers of 2)
 
