@@ -5,12 +5,12 @@ Here are the CRC cards for the project scenario
 | **QRCode** | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Hold value of barcode | Camera |
+| Holds value of the barcode/code scanned | Camera |
 | Is given a score by the system | Photo |
-| Added to system | Geolocation |
-| Value of code is hashed, and given to system | Score |
-| Show up on map | Map |
-| To be found by a user | Account |
+| A QR code is added to the system | Geolocation |
+| The value of the QR code is hashed, and given to the system | Score |
+| Shows up on the map for other users to see and investigate | Map |
+| QR code can be found by a user on the map | Account |
 
 
 | **PhoneCamera** | |
@@ -23,35 +23,35 @@ Here are the CRC cards for the project scenario
 | **Photo** | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Hold photo of QR code or location | Camera |
+| Is the physical photo of the QR code or the location of the QR code in the world | Camera |
 | Taken by Camera | QRCode |
-| Saved to Account | Account |
+| Photo of QR location can be saved to Account | Account |
 
 
 | Geolocation | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Represent latitude and longitude | QRCode |
-| Be declined | Other User |
-| Be on map | Map |
-| Show user locations | Account |
+| Represents the latitude and longitude of a particular location | QRCode |
+| Can be declined by the user if they do not want to keep the geolocation | Other User |
+| Shows up on the map | Map |
+| Holds location of other user's QR code scans | Account |
 | | Photo |
 
 
 | Score | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Hold different types of scores | QRCode |
-| Get score from hash | Other User |
-| Displayed on map | Account |
+| Represents different types of scores | QRCode |
+| Get score from hash gathered from a QR code | Other User |
+| Displayed on the map along with a QR code that has been scanned | Account |
 
 
 | Other User | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Interact with user | Account |
-| Have scores | QRCode |
-| Have photos | Score |
+| Other users can interact with the user of the app | Account |
+| Has the scores of the QR codes they have scanned | QRCode |
+| Has the photos of the locations of QR's they have scanned | Score |
 | | Photo |
 | | Geolocation |
 | | Map |
@@ -60,29 +60,29 @@ Here are the CRC cards for the project scenario
 | Map | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Display and show location of QR code | QRCode |
-| Display Score | Score |
-| Show location of other users | Geolocation |
-| Show map | Other User |
+| Display and show locations of the QR codes | QRCode |
+| Display the score corresponding to each QR code | Score |
+| Shows the location of other users on the map | Geolocation |
+| Displays the map interface, modelling the real world | Other User |
 
 
 | Account | |
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
 | Contain user information | QRCode |
-| Have user scores | Photo |
-| Have QR codes and their locations | Geolocation |
+| Have the scores of the QR codes the user has scanned | Photo |
+| Have QR codes and their locations for the codes the user has scanned | Geolocation |
 | | Score |
 
 
 | System ||
 | -- | -- |
 | **Responsibilities** | **Collaborators** |
-| Scan images | QRCode |
-| Prompt for photo | Photo |
-| Add scores | Camera |
-| Get geolocation | Score |
-| Interact with user | Geolocation |
+| Scans images provided by the user | QRCode |
+| Prompts the user for a photo of the location of the scanned QR code | Photo |
+| Adds score of QR code scanned to the user account | Camera |
+| Gets geolocation of the scanned QR code | Score |
+| Interacts with user | Geolocation |
 | | Account | 
 | | Map |
 
