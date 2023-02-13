@@ -8,11 +8,18 @@
 
 | **User Story code** | **User Story Description** | **Story Points** | **Risk Level** |
 | --- | --- | --- | ---|
+| US 01.01.01 | As a player, I want to add new QR codes to my account | 4 | Large |
+| US 01.02.01 | As a player, I want to see what QR codes I have added to my account | 
+| US 01.03.01 | As a player, I want to remove QR codes from my account |
+|
+|
+|
+|
+|
+|
+|
 
-| **4** |
-| ----  |
-|**Adding new QR codes using phone camera** |   
-|  **Large**  |
+
 
 | **2** |
 | ----  |
