@@ -1,15 +1,12 @@
 **User Story Format**: 
 
-| **Story Points** |
-|       ----       |
-|     **Story**    |   
-|  **Risk Level**  |
-
 **Story Points**: 1/2, 1, 2, 4, 8, 16...(Powers of 2)
-
 **Risk Level**: Small, Medium, Large
 
 **User Stories**:
+
+
+| User Story code | User Story Description | Story Points | Risk Level | Complete 
 
 | **4** |
 | ----  |
