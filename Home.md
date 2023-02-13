@@ -9,6 +9,8 @@ Welcome to the CMPUT301W23T31Project wiki!
 
 We have completed Project Part 1.
 
+## **Project Part 2**
+
 Here are the deliverables for Project Part 2.
 
 > [CRC Cards](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/CRC-Cards)
