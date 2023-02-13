@@ -10,3 +10,6 @@
 | Lyndon | ✓ |
 | Rishit | ✓ | 
 | Sizhou | ✓ |
+
+
+Minutes of the Meeting: 
