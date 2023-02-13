@@ -13,7 +13,7 @@
 | US 01.04.01 | As a player, I want to see my highest and lowest scoring QR codes | 1 | Small |
 | US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned | 1 | Small | 
 | US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned | 1/2 | Small | 
-| US 01.07.01 | As a player, I want to see other player’s profiles | 5 | Large |
+| US 01.07.01 | As a player, I want to see other player’s profiles | 4 | Large |
 | US 02.01.01 | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object | 8 | Large | 
 | US 02.02.01 | As a player, I want to be able to comment on QR codes | 4 | Medium | 
 | US 02.03.01 | As a player, I want to be able to browse QR codes that other players have scanned | 4 | Medium | 
