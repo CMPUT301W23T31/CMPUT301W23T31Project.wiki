@@ -2,7 +2,7 @@ Welcome to the CMPUT301W23T31Project wiki!
 
 > [Members](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Members)
 
-> [Meeting 1: 7th February, 2023](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Meeting-1:-7th-February,-2022)
+> [Meeting 1: 7th February, 2023](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Meeting-1:-7th-February,-2023)
 
 > [Meeting 2: 16th February, 2023](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Meeting-2:-16th-February,-2023)
 
