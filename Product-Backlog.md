@@ -8,9 +8,9 @@ This page stores all the user stories with assigned Story Points and Risk level 
 
 | **User Story code** | **User Story Description** | **Story Points** | **Risk Level** |
 | --- | --- | --- | ---|
-| [US 01.01.01]() | As a player, I want to add new QR codes to my account | 4 | Large |
-| US 01.02.01 | As a player, I want to see what QR codes I have added to my account | 1/2 | Small | 
-| US 01.03.01 | As a player, I want to remove QR codes from my account | 1 | Small |
+| [US 01.01.01](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/issues/3) | As a player, I want to add new QR codes to my account | 4 | Large |
+| [US 01.02.01](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/issues/4) | As a player, I want to see what QR codes I have added to my account | 1/2 | Small | 
+| [US 01.03.01](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/issues/5) | As a player, I want to remove QR codes from my account | 1 | Small |
 | US 01.04.01 | As a player, I want to see my highest and lowest scoring QR codes | 1 | Small |
 | US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned | 1 | Small | 
 | US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned | 1/2 | Small | 
