@@ -1,6 +1,7 @@
 **User Story Format**: 
 
 **Story Points**: 1/2, 1, 2, 4, 8, 16...(Powers of 2)
+
 **Risk Level**: Small, Medium, Large
 
 **User Stories**:
