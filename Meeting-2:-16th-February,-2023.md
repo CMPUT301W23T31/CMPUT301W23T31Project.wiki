@@ -13,3 +13,5 @@
 
 
 Minutes of the Meeting: 
+* Discussed the designed CRC cards, User Stories and Storyboard 
+* Made the proposed changes to the CRC cards, User Stories and Storyboard 
