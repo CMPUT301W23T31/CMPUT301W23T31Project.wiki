@@ -1,4 +1,4 @@
-This page stores all the user stories with assigned Story Points and Risk level on the scale listed below. Check out our [Kanban Board](https://github.com/orgs/CMPUT301W23T31/projects/3) to see the detailed view of user stories in progress.
+This page stores all the user stories with assigned Story Points and Risk level on the scale listed below. Check out our [Kanban Board](https://github.com/orgs/CMPUT301W23T31/projects/3) to see the detailed view of user stories in progress. Note that the user stories on the Kanban Board having a 'Half-way Checkpoint' label are the stories that will be released for the halfway checkpoint.
 
 **Story Points**: 1/2, 1, 2, 4, 8, 16...(Powers of 2)
 
@@ -33,7 +33,28 @@ This page stores all the user stories with assigned Story Points and Risk level 
 | [US 09.01.01](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/issues/25) | As an owner, I don’t want to store big images online | 4 | Medium |
 
 
-
-
+<img width="1060" alt="Screenshot 2023-02-13 at 9 41 43 AM" src="https://user-images.githubusercontent.com/113629588/218519444-f16f523d-5756-46a7-9846-f7dad0ee45cd.png">
+<img width="1050" alt="Screenshot 2023-02-13 at 9 41 54 AM" src="https://user-images.githubusercontent.com/113629588/218519468-b3a0ec56-7366-453b-a1dd-7ddb20615eb2.png">
+<img width="1048" alt="Screenshot 2023-02-13 at 9 42 05 AM" src="https://user-images.githubusercontent.com/113629588/218519479-9303bdc0-a2ae-49f3-97f9-8781c7cce8df.png">
+<img width="1036" alt="Screenshot 2023-02-13 at 9 42 16 AM" src="https://user-images.githubusercontent.com/113629588/218519498-2ec61148-46b8-43b9-8eea-95f8ab595108.png">
+<img width="1045" alt="Screenshot 2023-02-13 at 9 42 26 AM" src="https://user-images.githubusercontent.com/113629588/218519508-1d6b18b2-a878-462c-8f52-73c00c52301a.png">
+<img width="1047" alt="Screenshot 2023-02-13 at 9 42 39 AM" src="https://user-images.githubusercontent.com/113629588/218519525-60b132f6-921b-4496-bcb1-12f717b05e3e.png">
+<img width="1050" alt="Screenshot 2023-02-13 at 9 42 55 AM" src="https://user-images.githubusercontent.com/113629588/218519542-f16089b3-3c27-4b3c-b748-9df6e54a68ba.png">
+<img width="1042" alt="Screenshot 2023-02-13 at 9 43 24 AM" src="https://user-images.githubusercontent.com/113629588/218519554-28700e59-f982-4947-a56f-5950e8ae6180.png">
+<img width="1049" alt="Screenshot 2023-02-13 at 9 43 58 AM" src="https://user-images.githubusercontent.com/113629588/218519569-21fcc7c1-9c7e-46a5-bc57-97df43fa7bf1.png">
+<img width="1056" alt="Screenshot 2023-02-13 at 9 44 10 AM" src="https://user-images.githubusercontent.com/113629588/218519581-3f72d514-01b4-4b32-861b-e47c3f698c3a.png">
+<img width="1045" alt="Screenshot 2023-02-13 at 9 44 20 AM" src="https://user-images.githubusercontent.com/113629588/218519600-d0397120-f0ae-482a-b169-27560ab44f37.png">
+<img width="1049" alt="Screenshot 2023-02-13 at 9 44 29 AM" src="https://user-images.githubusercontent.com/113629588/218519612-e27da391-4f54-4259-99e1-e08f771eb470.png">
+<img width="1047" alt="Screenshot 2023-02-13 at 9 44 37 AM" src="https://user-images.githubusercontent.com/113629588/218519633-eb94e04f-a2ec-4478-9a26-7e97cf70d31c.png">
+<img width="1051" alt="Screenshot 2023-02-13 at 9 44 47 AM" src="https://user-images.githubusercontent.com/113629588/218519641-47a98607-9329-4964-afcf-4177212e99a8.png">
+<img width="1044" alt="Screenshot 2023-02-13 at 9 44 57 AM" src="https://user-images.githubusercontent.com/113629588/218519655-37533f0e-6a43-4e78-a3b9-25e4ad8505f1.png">
+<img width="1054" alt="Screenshot 2023-02-13 at 9 45 25 AM" src="https://user-images.githubusercontent.com/113629588/218519693-23680467-d1c0-4100-9e04-16ae79909833.png">
+<img width="1043" alt="Screenshot 2023-02-13 at 9 45 38 AM" src="https://user-images.githubusercontent.com/113629588/218519719-00d671cf-633a-4ba2-b0b1-b84b169bed1e.png">
+<img width="1050" alt="Screenshot 2023-02-13 at 9 45 47 AM" src="https://user-images.githubusercontent.com/113629588/218519734-f92a983d-e2bb-467e-ad75-309440b9bd2d.png">
+<img width="1043" alt="Screenshot 2023-02-13 at 9 45 57 AM" src="https://user-images.githubusercontent.com/113629588/218519751-83f54cdf-dcf0-45e7-a89e-e8a65580f044.png">
+<img width="1046" alt="Screenshot 2023-02-13 at 9 46 06 AM" src="https://user-images.githubusercontent.com/113629588/218519769-69a91d5c-404c-4722-89af-c6762dcc53a2.png">
+<img width="1053" alt="Screenshot 2023-02-13 at 9 46 16 AM" src="https://user-images.githubusercontent.com/113629588/218519775-fde7c313-db49-436a-873f-b159b9350434.png">
+<img width="1048" alt="Screenshot 2023-02-13 at 9 46 34 AM" src="https://user-images.githubusercontent.com/113629588/218519790-8ccc1a8f-8ecb-4f36-a178-2ab4f4def1ea.png">
+<img width="1058" alt="Screenshot 2023-02-13 at 9 46 46 AM" src="https://user-images.githubusercontent.com/113629588/218519801-94b66431-f0d7-4467-a9a9-2516aadfb66b.png">
 
 
