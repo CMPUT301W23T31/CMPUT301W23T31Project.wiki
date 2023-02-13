@@ -11,3 +11,5 @@ Here are the deliverables for Project Part 2.
 > [Product Backlog](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Product-Backlog)
 
 > [Storyboard](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Storyboard)
+
+> [Meeting 1: 7th February, 2022]()
