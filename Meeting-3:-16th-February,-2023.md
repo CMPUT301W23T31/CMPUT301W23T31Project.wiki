@@ -25,8 +25,8 @@ Work breakdown for work to be completed between 16th Feb - 18th Feb
 - API(QR codes in particular)- Saumya and Lyndon
 
 Goals to be met before next meeting:
-Set up classes/layout for first 10-12 fragments including:
-   Home Screen
-   Hamburger Menu
-   fragments accessed from Home Screen
-Work on Scanning/creating codes for QR codes, calculating scores, generating unique names, setting up database records etc.
+- Set up classes/layout for first 10-12 fragments including:
+   - Home Screen
+   - Hamburger Menu
+   - fragments accessed from Home Screen
+- Work on Scanning/creating codes for QR codes, calculating scores, generating unique names, setting up database records etc.
