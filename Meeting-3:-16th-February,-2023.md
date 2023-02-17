@@ -16,7 +16,7 @@ Interests for work on project
 - Rishit: API (QR Code & Map), Java, Class Design
 - Carson: XML/Layout & Database/Class Design
 - Josh: Player Account & User Interaction
-- Russel: Whatever & UI/UX
+- Sizhou: Whatever & UI/UX
 - Lyndon: API (Map) & Database design
 
 Work breakdown for work to be completed between 16th Feb - 18th Feb
