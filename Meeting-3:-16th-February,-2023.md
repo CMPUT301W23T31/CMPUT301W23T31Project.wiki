@@ -20,8 +20,8 @@ Interests for work on project
 - Lyndon: API (Map) & Database design
 
 Work breakdown for work to be completed between 16th Feb - 18th Feb
-- Layout/xml- Carson and Russel
-- Fragments/dialogs navigation- Josh and RJ
+- Layout/xml- Carson and Sizhou
+- Fragments/dialogs navigation- Josh and Rishit
 - API(QR codes in particular)- Saumya and Lyndon
 
 Goals to be met before next meeting:
