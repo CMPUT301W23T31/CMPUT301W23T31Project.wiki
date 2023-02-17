@@ -13,7 +13,7 @@
 
 Interests for work on project
 - Saumya: QR code API & Sorting/math
-- RJ: API (QR Code & Map), Java, Class Design
+- Rishit: API (QR Code & Map), Java, Class Design
 - Carson: XML/Layout & Database/Class Design
 - Josh: Player Account & User Interaction
 - Russel: Whatever & UI/UX
