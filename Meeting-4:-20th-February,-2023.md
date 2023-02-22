@@ -21,8 +21,8 @@
 
 **Goals to meet before the next meeting:**
 * Fixing the top part of the screen for the app, hamburger menu is included (Carson)
-* Coming up with a better? Naming system (Carson)
-* Fragments not completed - QR code stats, search user, search user (Josh and RJ)
+* Coming up with a better(?) naming system (Carson)
+* Fragments not completed - QR code stats, search user, search qr code (Josh and RJ)
 * Player information- login information, database, connection with QR codes (Josh, Lyndon, Saumya)
 * Xml for QR code stats, Home Screen, user search, my scans— Russel
 * Location recorded for every QR code (Lyndon, Saumya)
