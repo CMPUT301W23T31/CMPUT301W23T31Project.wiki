@@ -19,7 +19,7 @@
 * Lyndon and Saumya- Major API stuff. Figured out how to scan a QR code, name the QR code (using a text file with words), hash the data given by the QR code to give a score, and store the scanned QR code in a database (QR code object)
 * Lyndon- commented the code, wrote tests for methods, in charge of merging pull requests (resolving conflicts, helping team members with issues)
 
-**Goals to meet before the next meeting:
+**Goals to meet before the next meeting:**
 * Fixing the top part of the screen for the app, hamburger menu is included (Carson)
 * Coming up with a better? Naming system (Carson)
 * Fragments not completed - QR code stats, search user, search user (Josh and RJ)
