@@ -9,6 +9,8 @@ Welcome to the CMPUT301W23T31Project wiki!
 
 > [Meeting 3: 16th February, 2023](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Meeting-3:-16th-February,-2023)
 
+> [Meeting 4: 20th February, 2023](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Meeting-4:-20th-February,-2023)
+
 We have completed Project Part 1.
 
 ## **Project Part 2**
