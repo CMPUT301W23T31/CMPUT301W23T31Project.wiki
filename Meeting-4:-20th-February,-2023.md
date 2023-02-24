@@ -12,7 +12,7 @@
 | Sizhou | ✓ |
 
 **Progress on project since last meeting:**
-* RJ - set up Player Info, My Scans, My Account, currently working on Explore and connected them
+* Rishit - set up Player Info, My Scans, My Account, currently working on Explore and connected them
 * Josh- set up App info, four leaderboards, Home Screen(Activity), Title Screen Activities and did the navigation between them
 * Carson- Worked on the xml for about half of the app, leaderboard, my scans, content files, player details
 * Russel- Did the App info xml. Gonna do the Explore xml, and content
@@ -22,7 +22,7 @@
 **Goals to meet before the next meeting:**
 * Fixing the top part of the screen for the app, hamburger menu is included (Carson)
 * Coming up with a better(?) naming system (Carson)
-* Fragments not completed - QR code stats, search user, search qr code (Josh and RJ)
+* Fragments not completed - QR code stats, search user, search qr code (Josh and Rishit)
 * Player information- login information, database, connection with QR codes (Josh, Lyndon, Saumya)
 * Xml for QR code stats, Home Screen, user search, my scans— Russel
 * Location recorded for every QR code (Lyndon, Saumya)
