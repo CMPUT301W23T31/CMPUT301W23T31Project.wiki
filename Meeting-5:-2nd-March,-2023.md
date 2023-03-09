@@ -12,7 +12,7 @@
 | Sizhou | ✓ |
 
 **Progress on project since last meeting:**
-* Rishit - Configured the Map API, worked on some Activities, made map accessible to all group members, added user search fragment, added user search fragment
+* Rishit - Configured the Map API, worked on some Activities, made map accessible to all group members, added user search fragment, added QR search fragment
 * Josh- Continued to work on some activities such as Title Screen, Home Screen, Leaderboards
 * Carson- Designed a more sophisticated scoring system, created a QR code stats screen, and update some other screens
 * Sizhou- Worked on improving the hamburger menu across all screens, added account info screen, made some screens more visually appealing
