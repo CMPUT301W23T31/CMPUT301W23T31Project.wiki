@@ -16,7 +16,7 @@
 * Josh- Refined the QR code statistics displays, can see who else has scanned what QR codes, hooked up a new collection in the database
 * Carson- Refined the xml, improved visuals greatly and provided xml code for fragments that needed it
 * Sizhou- Did the title screen/login logo, added Home Screen image buttons, fixed delete button in MyScans
-* Saumya- Enabled adding comments, added markers to the map, connecting map with QR code stats / viewing, displayed the user's scans
+* Saumya- Enabled adding comments to qr codes(connected to the database as well), added markers to the map, connecting map with QR code stats / viewing, displayed the user's scans
 * Lyndon- Helped resolve some bugs, helped with navigating QR code stats to the map
 
 **Goals to meet before the next meeting:**
