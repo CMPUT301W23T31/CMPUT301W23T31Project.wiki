@@ -21,5 +21,6 @@ Here are the deliverables for Project Part 2.
 ## **Project Part 3**
 All the tests for this Project can be found under AndroidTest and Test in the app files. When running the tests, please use test_qr_code.png when prompted to scan a QR Code, this can be found in the drawable folder. Thank you!
 > [UML Diagram](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/UML-Diagram)
+> [References](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/blob/main/References.txt)
 
 
