@@ -1,0 +1,1 @@
+[CMPUT301W22Midterm2 (1).pdf](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/files/10959942/CMPUT301W22Midterm2.1.pdf)
