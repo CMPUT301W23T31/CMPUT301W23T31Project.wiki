@@ -29,5 +29,6 @@ Here are the deliverables for Project Part 2.
 > [Storyboard](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Storyboard)
 
 ## **Project Part 3**
+> [UML Diagram](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/UML-Diagram)
 
 
