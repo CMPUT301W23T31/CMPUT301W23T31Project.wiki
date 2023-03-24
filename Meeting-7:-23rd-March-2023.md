@@ -1,6 +1,6 @@
 **Meeting 6**
 
-**Date: 9th March, 2023**
+**Date: 23rd March, 2023**
 
 | Members Attendance: | |
 |---|---|
