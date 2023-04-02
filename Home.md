@@ -26,3 +26,5 @@ All the tests for this Project can be found under AndroidTest and Test in the ap
 
 ## **Project Part 4**
 
+> [Final Storyboard](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Final-Storyboard)
+
