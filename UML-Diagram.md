@@ -1,3 +1,2 @@
 
-![CMPUT301W23T31Project drawio](https://user-images.githubusercontent.com/113388661/224780374-3081600a-f7a0-485a-b515-8e3fedf7fee1.png)
-[CMPUT301W23T31Project.drawio.pdf](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/files/10959969/CMPUT301W23T31Project.drawio.pdf)
+![CMPUT301W23T31Projectfinal drawio](https://user-images.githubusercontent.com/113388661/229414129-0827c4b3-f63d-4a8b-8d5c-75b9e9d4b767.png)
