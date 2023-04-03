@@ -30,3 +30,5 @@ All the tests for this Project can be found under AndroidTest and Test in the ap
 
 > [Part 4 UML Diagram](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/wiki/Part-4-UML-Diagram)
 
+> [References](https://github.com/CMPUT301W23T31/CMPUT301W23T31Project/blob/main/References.txt)
+
